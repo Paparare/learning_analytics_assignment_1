@@ -1,0 +1,56 @@
+﻿Variable name,Variable column location,Variable label,Question text,Measurement level,Value,Value label
+data.id,1,Unique participant identifier,N/A,Nominal,2 to 240,
+example,2,"Example number associated with help-seeking/help-giving interaction assessed by participant (see ""examples_2022-07-08.csv"")",N/A,Nominal,1 to 20,
+year,3,Participant year in school,"""Please indicate your year""",Nominal,1,Freshman
+,,,,,2,Sophomore
+,,,,,3,Junior
+,,,,,4,Senior
+gender,4,Participant gender,"""Please indicate your gender""",Nominal,1,Woman or non-binary
+,,,,,2,Man
+race,5,Participant race/ethnicity,"""Please indicate your race/ethnicity""",Nominal,1,Asian or Asian American
+,,,,,2,Black or African American
+,,,,,3,Hispanic or Latino
+,,,,,4,White
+,,,,,5,Other race
+bel_1,6,Participant response to first item on sense of belonging measure,"""I feel like a real part of this class""",Ordinal,1,Not at all true
+,,,,,2,Slightly true
+,,,,,3,Moderately true
+,,,,,4,Mostly true
+,,,,,5,Completely true
+bel_2,7,Participant response to second item on sense of belonging measure,"""Sometimes I feel as if I don’t belong in this class""",Ordinal,1,Not at all true
+,,,,,2,Slightly true
+,,,,,3,Moderately true
+,,,,,4,Mostly true
+,,,,,5,Completely true
+bel_3,8,Participant response to third item on sense of belonging measure,"""I am included in lots of activities in this class""",Ordinal,1,Not at all true
+,,,,,2,Slightly true
+,,,,,3,Moderately true
+,,,,,4,Mostly true
+,,,,,5,Completely true
+bel_4,9,Participant response to fourth item on sense of belonging measure,"""I feel very different from most other students in this class""",Ordinal,1,Not at all true
+,,,,,2,Slightly true
+,,,,,3,Moderately true
+,,,,,4,Mostly true
+,,,,,5,Completely true
+bel_5,10,Participant response to fifth item on sense of belonging measure,"""I wish I were in a different class""",Ordinal,1,Not at all true
+,,,,,2,Slightly true
+,,,,,3,Moderately true
+,,,,,4,Mostly true
+,,,,,5,Completely true
+bel_6,11,Participant response to sixth item on sense of belonging measure,"""I feel proud of belonging to this class""",Ordinal,1,Not at all true
+,,,,,2,Slightly true
+,,,,,3,Moderately true
+,,,,,4,Mostly true
+,,,,,5,Completely true
+bel_2_r,12,"bel_2, reverse scored",N/A,Ordinal,1 to 5,
+bel_4_r,13,"bel_4, reverse scored",N/A,Ordinal,1 to 5,
+bel_5_r,14,"bel_5, reverse scored",N/A,Ordinal,1 to 5,
+rating,15,Participant helpfulness rating,"""How helpful is this response?""",Ordinal,1,Not helpful
+,,,,,2,Slightly helpful
+,,,,,3,Somewhat helpful
+,,,,,4,Helpful
+,,,,,5,Very helpful
+explanation,16,Participant's open-ended response explaining why they selected the helpfulness rating they did,"""Please use the space below to explain why you selected the level of helpfulness that you did.""",String,Answer given as open-ended text response,
+social_support,17,Indicates whether participant mentioned social support in their open-ended response,,Nominal,0,Does not mention social support
+,,,,,1,Mentions social support
+resp_len,18,Indicates number of characters in participant's open-ended response,,Scale,,

@@ -1,0 +1,23 @@
+General information -
+Date created: 2022-07-08
+Title: Data for: sense of belonging predicts perceived helpfulness in online peer help-giving interactions
+Principal Investigator: Michelle Perry, mperry@illinois.edu
+Contact for questions: Amos Jeng, amosj2@illinois.edu
+Keywords: help-giving; discussion forums; sense of belonging; college student
+Funding source: Institute of Education Sciences, U.S. Department of Education 
+
+Methodological information -
+Date of data collection: Fall 2021 academic semestser
+Geographic location: large public university in midwestern United States
+Sample: undergraduate students enrolled in an introductory statistics course during the Fall 2021 semester
+Sampling method: voluntary response sampling
+Sample size: 223*
+Participant compensation: extra credit
+Procedure: participants viewed and assessed the helpfulness of 20 examples of online help-seeking-and-help-giving exchanges adapted from forum posts from an actual statistics course. Each example consisted of two discussion forum posts: a request for help from a student and a corresponding help-giving reply. Participants (a) rated each help-giving reply; and (b) explained the reasoning behind their choice via an open-ended text response. At the end of the survey, participants completed a measure assessing their sense of belonging to their course community, as well as a demographic questionnaire. 
+
+*Originally, 240 students completed the survey. We excluded 10 students who exhibited response bias by either providing the same rating for all help-giving examples or the same word-for-word explanation for more than 50% of open-ended responses, as well as an additional 7 students who were missing demographic information on at least one variable
+
+Data and file overview -
+"codebook_2022-07-08.csv": contains information for each variable in the survey data file.
+"survey-data_2022-07-08.csv": contains cleaned survey data for the 223 participants included in analysis.
+"examples_2022-07-08.csv": contains full list of the 20 example help-seeking/help-giving interactions assessed by participant in the survey, in the order they were presented.

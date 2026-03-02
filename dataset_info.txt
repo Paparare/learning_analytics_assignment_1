@@ -1,0 +1,30 @@
+##########################################################################################
+#  About this file:
+#  The dataset described in this info file was downloaded in part or in whole
+#  from the Illinois Data Bank.
+#  This info file contains citation information, a permanent digital object identifier (DOI),
+#  and a listing of all data files available for this dataset.
+#  Keep this info file so in the future you'll know where you obtained
+#  the data files you've just downloaded.
+##########################################################################################
+
+[ DOI: ] 10.13012/B2IDB-2872989_V1
+[ Title: ] Data for: Sense of Belonging Predicts Perceived Helpfulness in Online Peer Help-Giving Interactions
+[ Creators: ] Jeng, Amos; Bosch, Nigel; Perry, Michelle
+[ Publisher: ] University of Illinois at Urbana-Champaign
+[ Publication Year: ] 2022
+
+[ Citation: ] Jeng, Amos; Bosch, Nigel; Perry, Michelle (2022): Data for: Sense of Belonging Predicts Perceived Helpfulness in Online Peer Help-Giving Interactions. University of Illinois at Urbana-Champaign. https://doi.org/10.13012/B2IDB-2872989_V1
+
+[ Description: ] This dataset was developed as part of an online survey study that explores student characteristics that may predict what one finds helpful in replies to requests for help posted to an online college course discussion forum. 223 college students enrolled in an introductory statistics course were surveyed on their sense of belonging to their course community, as well as how helpful they found 20 examples of replies to requests for help posted to a statistics course discussion forum.
+
+[ Keywords: ] help-giving; discussion forums; sense of belonging; college student
+[ License: ] CC0 - https://creativecommons.org/publicdomain/zero/1.0/
+[ Corresponding Creator: ] Amos Jeng
+[ Funder: ] Institute of Education Sciences, U.S. Department of Education - [ Grant: ] R305A180211
+
+[ Files (4): ] 
+. readme_2022-07-08.txt, 2.11 KB
+. codebook_2022-07-08.csv, 3.04 KB
+. examples_2022-07-08.csv, 5.96 KB
+. survey-data_2022-07-08.csv, 501 KB
